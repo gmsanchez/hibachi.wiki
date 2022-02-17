@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/5407486/154537532-af315ffa-ec66-4fd7-ac55-decc515dcd6f.PNG" alt="Vista general 3D del diseño del hibachi con anotaciones de los distintos componentes" width="75%"/>
+<img src="https://user-images.githubusercontent.com/5407486/154544098-870711fe-f698-4527-8f28-1e5107c17c92.png" alt="Vista general 3D del diseño del hibachi con anotaciones de los distintos componentes" width="75%"/>
 
 ## Archivos para impresión
 
