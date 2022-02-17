@@ -1,3 +1,7 @@
+## Archivos para impresión
+
+En el siguiente [link](https://www.thingiverse.com/thing:5251068) se encuentran subidos los archivos STL de las distintas cajas y protectores utilizados para la construcción del vehículo.
+
 ## Base de acrílico, motores y protectores
 
 <img src="https://user-images.githubusercontent.com/5407486/154487992-5fdc8b01-8ef1-46e8-acd2-e298d5e378ac.jpg" alt="Vista superior de la base con los cuatro motores instalados" width="50%"/>
